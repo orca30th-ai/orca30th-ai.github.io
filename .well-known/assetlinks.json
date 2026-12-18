@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "sa.azone.app",
+        "sha256_cert_fingerprints": ["B3:FF:76:E6:A8:3A:58:A9:35:43:00:9D:2B:C3:3C:7D:BD:7E:26:84:BC:F7:94:65:FF:5E:1A:18:09:B1:5A:98"]
+      }
+    }]
